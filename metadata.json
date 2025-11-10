@@ -1,0 +1,7 @@
+{
+    "name": "Sound Output Switcher",
+    "description": "Quickly switch between sound output devices.",
+    "uuid": "sound-output-switcher@chungvh.com",
+    "shell-version": ["46"],
+    "url": "https://github.com/vhchung/gnome-shell-extension-sound-output-switcher"
+}
